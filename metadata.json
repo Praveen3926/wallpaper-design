@@ -1,0 +1,6 @@
+{
+  "name": "Wallpaper",
+  "description": "Ultra-luxury custom-grade wallpaper e-commerce, AI visualizer, and designer workspace platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
